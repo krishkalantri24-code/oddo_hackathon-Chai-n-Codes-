@@ -1,0 +1,22 @@
+# Script to remove all icons from Dashboard.tsx
+# Replace each icon with empty div
+
+DocumentTextIcon -> <div className="w-5 h-5"></div>
+ArrowTrendingUpIcon -> <div className="w-5 h-5"></div>
+ArrowTrendingDownIcon -> <div className="w-5 h-5"></div>
+ClockIcon -> <div className="w-5 h-5"></div>
+CheckCircleIcon -> <div className="w-5 h-5"></div>
+CurrencyDollarIcon -> <div className="w-5 h-5"></div>
+UserGroupIcon -> <div className="w-5 h-5"></div>
+CalendarIcon -> <div className="w-5 h-5"></div>
+PlusIcon -> <div className="w-5 h-5"></div>
+EyeIcon -> <div className="w-5 h-5"></div>
+
+# Layout icons
+HomeIcon -> <div className="w-5 h-5"></div>
+UserIcon -> <div className="w-5 h-5"></div>
+ArrowRightOnRectangleIcon -> <div className="w-5 h-5"></div>
+Bars3Icon -> <div className="w-5 h-5"></div>
+XMarkIcon -> <div className="w-5 h-5"></div>
+SunIcon -> <div className="w-5 h-5"></div>
+MoonIcon -> <div className="w-5 h-5"></div>

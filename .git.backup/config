@@ -1,0 +1,14 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	ignorecase = true
+[advice]
+	addEmbeddedRepo = false
+[remote "origin"]
+	url = https://github.com/krishkalantri24-code/oddo_hackathon-Chai-n-Codes-
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[user]
+	email = krish.kalantri24@vit.edu
+	name = krishkalantri24-code
